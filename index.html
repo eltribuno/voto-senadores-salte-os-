@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voto de senadores salte&ntilde;os</title>
+  <style>
+    :root{
+      --ok:#3c6e71;   /* A favor */
+      --no:#ff4000;   /* En contra */
+      --abs:#7698b3;  /* Abstenci&oacute;n */
+      --aus:#bababa;  /* Ausente */
+      --text:#000;
+      --muted:#444;
+      --border:#ddd;
+      --bg:#fff;
+      --chip:#f3f3f3;
+    }
+    body{
+      margin:0; background:var(--bg); color:var(--text);
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;
+      padding:16px;
+    }
+    .wrap{max-width:800px;margin:0 auto}
+    header{margin-bottom:20px}
+    .title{font-size:22px;font-weight:700}
+    .subtitle{color:var(--muted);font-size:14px;margin-top:4px}
+    .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .badge{
+      display:inline-flex;align-items:center;gap:8px;
+      background:var(--chip);border:1px solid var(--border);border-radius:999px;
+      padding:6px 10px;font-size:12px;color:var(--muted)
+    }
+    .dot{width:12px;height:12px;border-radius:50%}
+    .list{display:flex;flex-direction:column;gap:16px}
+    .card{
+      border:1px solid var(--border); border-radius:16px; background:#fff; 
+      display:grid; grid-template-columns:96px 1fr; gap:14px; padding:12px;
+    }
+    .avatarBox{display:flex;align-items:center;justify-content:center;padding:4px}
+    .avatar{
+      width:88px;height:88px;border-radius:50%;object-fit:cover;
+      border:2px solid var(--border); background:#fff;
+    }
+    .info{display:flex;flex-direction:column;gap:6px}
+    .name{font-weight:700;font-size:16px}
+    .block{font-size:13px;color:var(--muted)}
+    .matrix{
+      width:100%; border:1px solid var(--border); border-radius:12px; overflow:hidden;
+      display:grid; grid-template-columns:1fr 1fr 1fr; font-size:13px; margin-top:6px
+    }
+    .matrix .head{background:#f7f7f7;color:#111;font-weight:600;text-align:center;padding:8px;border-bottom:1px solid var(--border)}
+    .matrix .row{display:contents}
+    .matrix .cell{
+      border-right:1px solid var(--border); border-bottom:1px solid var(--border);
+      padding:8px; display:flex; align-items:center; justify-content:center; gap:6px; text-align:center
+    }
+    .matrix .cell:last-child{border-right:none}
+    .row:last-child .cell{border-bottom:none}
+    .tag{
+      display:inline-flex;align-items:center;gap:6px;
+      padding:4px 10px; border-radius:999px; color:#fff; font-weight:600; font-size:12px;
+    }
+    .tag.ok{background:var(--ok)}
+    .tag.no{background:var(--no)}
+    .tag.abs{background:var(--abs)}
+    .tag.aus{background:var(--aus); color:#111}
+    .foot{font-size:12px;color:var(--muted);margin-top:6px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">C&oacute;mo votaron los senadores salte&ntilde;os</div>
+      <div class="subtitle">Emergencia pedi&aacute;trica (Hospital Garrahan) | Financiamiento universitario | Ley original y rechazo al veto</div>
+      <div class="legend">
+        <span class="badge"><span class="dot" style="background:var(--ok)"></span>A favor</span>
+        <span class="badge"><span class="dot" style="background:var(--no)"></span>En contra</span>
+        <span class="badge"><span class="dot" style="background:var(--abs)"></span>Abstenci&oacute;n</span>
+        <span class="badge"><span class="dot" style="background:var(--aus)"></span>Ausente</span>
+      </div>
+    </header>
+
+    <section class="list">
+      <!-- Romero -->
+      <article class="card">
+        <div class="avatarBox">
+          <img class="avatar" src="https://uscdn.eltribuno.com/102025/1759453683423.jpg" alt="Juan Carlos Romero">
+        </div>
+        <div class="info">
+          <div class="name">Juan Carlos Romero</div>
+          <div class="block">Juntos por el Cambio</div>
+          <div class="matrix">
+            <div class="head">&nbsp;</div><div class="head">Ley original</div><div class="head">Rechazo veto</div>
+            <div class="row"><div class="cell">Garrahan</div><div class="cell"><span class="tag aus">Ausente</span></div><div class="cell"><span class="tag ok">A favor</span></div></div>
+            <div class="row"><div class="cell">Universidades</div><div class="cell"><span class="tag abs">Abstenci&oacute;n</span></div><div class="cell"><span class="tag ok">A favor</span></div></div>
+          </div>
+          <div class="foot">Fuente: C&aacute;mara de Senadores</div>
+        </div>
+      </article>
+
+      <!-- Jiménez -->
+      <article class="card">
+        <div class="avatarBox">
+          <img class="avatar" src="https://uscdn.eltribuno.com/102025/1759453681864.jpg" alt="Nora del Valle Jim&eacute;nez">
+        </div>
+        <div class="info">
+          <div class="name">Nora del Valle Jim&eacute;nez</div>
+          <div class="block">Uni&oacute;n por la Patria</div>
+          <div class="matrix">
+            <div class="head">&nbsp;</div><div class="head">Ley original</div><div class="head">Rechazo veto</div>
+            <div class="row"><div class="cell">Garrahan</div><div class="cell"><span class="tag ok">A favor</span></div><div class="cell"><span class="tag ok">A favor</span></div></div>
+            <div class="row"><div class="cell">Universidades</div><div class="cell"><span class="tag ok">A favor</span></div><div class="cell"><span class="tag ok">A favor</span></div></div>
+          </div>
+          <div class="foot">Fuente: C&aacute;mara de Senadores</div>
+        </div>
+      </article>
+
+      <!-- Leavy -->
+      <article class="card">
+        <div class="avatarBox">
+          <img class="avatar" src="https://uscdn.eltribuno.com/102025/1759453679760.jpg" alt="Sergio Leavy">
+        </div>
+        <div class="info">
+          <div class="name">Sergio Leavy</div>
+          <div class="block">Uni&oacute;n por la Patria</div>
+          <div class="matrix">
+            <div class="head">&nbsp;</div><div class="head">Ley original</div><div class="head">Rechazo veto</div>
+            <div class="row"><div class="cell">Garrahan</div><div class="cell"><span class="tag ok">A favor</span></div><div class="cell"><span class="tag ok">A favor</span></div></div>
+            <div class="row"><div class="cell">Universidades</div><div class="cell"><span class="tag ok">A favor</span></div><div class="cell"><span class="tag ok">A favor</span></div></div>
+          </div>
+          <div class="foot">Fuente: C&aacute;mara de Senadores</div>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <!-- Script para enviar altura al padre -->
+  <script>
+    function sendHeight(){
+      var h = document.documentElement.scrollHeight || document.body.scrollHeight;
+      parent.postMessage({ type: "ET-embed-height", height: h }, "*");
+    }
+    window.addEventListener("load", sendHeight);
+    window.addEventListener("resize", sendHeight);
+    setTimeout(sendHeight, 800);
+  </script>
+</body>
+</html>
